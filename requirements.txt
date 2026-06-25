@@ -1,0 +1,11 @@
+torch>=2.3
+torchvision>=0.18
+numpy>=1.24
+pandas>=2.0
+Pillow>=10.0
+tqdm>=4.66
+matplotlib>=3.8
+segmentation-models-pytorch>=0.4.0
+transformers>=4.41
+safetensors>=0.4
+huggingface-hub>=0.23

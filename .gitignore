@@ -1,0 +1,31 @@
+# 屏蔽大文件、数据集、训练输出、缓存
+__pycache__/
+*.pyc
+*.zip
+*.tar
+*.gz
+*.log
+*.png
+*.jpg
+*.jpeg
+*.csv
+*.json
+*.pt
+*.pth
+*.bin
+outputs/
+runs/
+pretrained/
+analysis_ckpts/
+sceneseg_*/
+data/
+nohup.out
+
+# 仅放行源码文件夹与代码文档
+!*/
+!*.py
+!*.sh
+!requirements.txt
+!README*.md
+!MODEL_SOURCES.md
+!.gitignore
